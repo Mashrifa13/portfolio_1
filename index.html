@@ -1,129 +1,226 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <title>portfolio_1</title>
+    <title>Mashrifa | Software Testing and Python Development</title>
+    <meta name="description" content="Mashrifa is a Computer Science and Engineering graduate and IT Intern at Adnovs Technologies LLP, Kannur, working in manual testing and Python and Django development." />
+    <meta name="theme-color" content="#13223a" />
+    <!--preview shown when the link is shared on LinkedIn, WhatsApp, etc. Update the address if the site moves-->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mashrifa | Software Testing and Python Development" />
+    <meta property="og:description" content="Mashrifa is a Computer Science and Engineering graduate and IT Intern at Adnovs Technologies LLP, Kannur, working in manual testing and Python and Django development." />
+    <meta property="og:url" content="https://portfolio1-henna-gamma.vercel.app/" />
+    <meta property="og:image" content="https://portfolio1-henna-gamma.vercel.app/preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
   </head>
-  <body class="bg-beige text-amber-950 ">
-    <!--NAVBAR-->
-    <header class="max-w-6xl mx-auto">
-      <nav>
-        <ul class="flex gap-x-4 gap-y-1 p-10">
-          <li class="mr-auto">
-            <a href="/"  class="text-2xl font-bold hover:text-amber-700 transition-colors">Mashrifa</a> <!--/ is used to go back to the home page-->
-          </li>
-          <li class="px-2">
-            <a href="https://www.linkedin.com/in/mashrifa" class=" hover:text-amber-700 transition-colors"  target="_blank" rel="noopener no-referrer"> <!--target="_blank" is used to open the link in a new tab and rel="noopener no-referrer" is used for security reasons-->
-            <i class="fa-brands fa-linkedin"></i>
-            <span class="hidden md:inline">Linkedin</span> </a>
-          </li>
-          <li class="px-2">
-            <a href="https://github.com/Mashrifa13" class=" hover:text-amber-700 transition-colors"  target="_blank" rel="noopener no-referrer"> <!--target="_blank" is used to open the link in a new tab and rel="noopener no-referrer" is used for security reasons-->
-            <i class="fa-brands fa-github"></i>
-            <span class="hidden md:inline">Github</span> </a>
+  <body class="bg-page text-ink leading-relaxed">
+    <!--HEADER-->
+    <header class="bg-band md:sticky md:top-0 z-10">
+      <div class="container-page flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-4">
+        <a href="/" class="text-xl font-semibold text-accent hover:text-accent-hover transition-colors">Mashrifa</a>
+        <nav aria-label="Main">
+          <ul class="flex gap-4 text-sm sm:text-base sm:gap-5 md:gap-8">
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-          </li> 
-          <li class="border-2 border-amber-950 text-beige bg-amber-950 px-2 rounded-2xl">
-            <a href="mailto:mashrifa1610@gmail.com" class=" hover:text-amber-700 transition-colors"> <!--mailto: is used to open the default email client with the specified email address-->
-            <i class="fa-solid fa-envelope"></i>
-            <span class="hidden md:inline">Email</span></a></li>
-           
-        </ul>
-      </nav>
-   </header>
-   <!--HERO-SECTION-->
-   <section class="max-w-5xl mx-auto items-center flex flex-col md:flex-row  mt-2 mb-10 p-5">
-    <div class="mx-3">
-      <h2 class="text-5xl font-bold mb-4">Hi, I'm Mashrifa</h2>
-      <p class="text-lg"> I am a B.Tech Computer Science and Engineering graduate, currently working as an IT Intern at Adnovs Global. During my internship, I have gained hands-on experience in Manual Testing, including test case execution, defect identification, validation, and web application testing. Alongside my testing experience, I am currently learning HTML and CSS to strengthen my understanding of web technologies and develop a better understanding of how web applications are structured and designed.</p>
-    <div class="mt-5 items-center">
-        <a href="#skills" class="p-2 border-2 rounded-2xl m-1 hover:text-amber-700 transition-colors">  
-          <i class="fa-solid fa-code"></i>
-          <span>Skills</span>
-        </a>
-        <a href="#education" class="p-2 border-2 rounded-2xl m-1 hover:text-amber-700 transition-colors">  
-          <i class="fa-solid fa-graduation-cap"></i>
-          <span>Education</span>
-        </a>
-        <a href="#contact" class="p-2 border-2 rounded-2xl m-1 hover:text-amber-700 transition-colors">
-          <i class="fa-solid fa-envelope"></i>
-          <span>Contact</span>
-        </a>
-    </div>
-    </div>
-    <img src="/me1.jpeg" class="rounded-full size-75 object-cover p-5 mt-5 ">
-   </section>
-   <!--SKILLS-SECTION-->
-   <section id="skills" class="max-w-5xl mx-auto p-5 grid gap-5 grid-cols-[repeat(auto-fit,minmax(300px,1fr))]">
-     <h2 class="text-3xl font-bold col-span-full text-center">Skills</h2>
-      <div class="flex justify-center  items-center gap-4 border-1 rounded-lg">
-        <img src="/3.png" alt="testing logo" class="size-10 p-1">
-        <span>Manual testing</span>
-      </div>
-      <div class="flex justify-center items-center gap-4 border-1 rounded-lg">
-        <img src="/1.jpg" alt="html logo" class="size-10 p-1">
-        <span>
-          HTML
-        </span>
-      </div>
-      <div class="flex justify-center items-center gap-4 border-1 rounded-lg">
-        <img src="/2.jpg" alt="css logo" class="size-10 p-1">
-        <span>
-          CSS
-        </span>
-      </div>
-    </section>
-    <!--EDUCATION-SECTION-->
-    <section id="education" class="max-w-5xl mx-auto p-5 grid gap-5 grid-cols-1">
-        <h2 class="text-3xl font-bold col-span-full text-center">Education</h2>
-        <ul>
-          <li class="border-2 shadow-lg rounded-2xl p-4 m-4">
-            <h4 class="text-2xl font-bold">Bachelor of Technology (B.Tech)</h4>
-            <h5 class="text-lg font-semibold text-red-900">Computer Science and Engineering</h5>
-            <p class="college">Sree Narayana Guru College of Engineering and Technology, Payyannur</p>
-            <p class="date">2022-2026</p>
-          </li>
-          <li class="border-2 rounded-2xl p-4 m-4 shadow-lg">
-            <h4 class="text-2xl font-bold">Higher Secondary Education</h4>
-            <h5 class="text-lg font-semibold text-red-900">Science Stream</h5>
-            <p class="college">Government Higher Secondary School, Cherukunnu</p>
-            <p class="date">2020-2022</p>
-          </li>
-        </ul>   
-     </section>
-     <!--CONTACT-SECTION-->
-     <section id="contact" class="max-w-5xl mx-auto p-5 mb-80 ">
-       <h2 class="text-3xl font-bold mb-4">Contact</h2>
-         <div class="grid gap-5 grid-cols-1 md:grid-cols-2 p-5 border-2 shadow-lg rounded-2xl">
+    <main>
+      <!--HERO-->
+      <section class="bg-band overflow-hidden">
+        <div class="container-page grid items-center gap-10 pt-8 md:grid-cols-[1.4fr_1fr] md:pt-16">
+          <div class="md:pb-24">
+            <p class="text-lg font-semibold text-accent-hover mb-3">Hi, I'm Mashrifa</p>
+            <h1 class="text-4xl lg:text-5xl font-semibold leading-tight text-balance">Web development with a tester's eye for detail</h1>
+            <p class="mt-5 max-w-xl text-lg">I'm a Computer Science and Engineering graduate and IT Intern at Adnovs Technologies LLP, working in manual testing and Python and Django development.</p>
+            <div class="flex flex-wrap gap-3 mt-8">
+              <a href="#projects" class="button button-solid">View projects</a>
+              <a href="#contact" class="button button-outline">Get in touch</a>
+            </div>
+          </div>
+          <div class="relative self-end w-full max-w-sm mx-auto md:max-w-none">
+            <div class="absolute inset-x-0 bottom-0 aspect-square translate-y-[30%] rounded-full bg-[#2f6690]"></div> <!--blue circle behind the portrait-->
+            <img src="/mashrifa.webp" alt="Portrait of Mashrifa" width="435" height="447" class="relative mx-auto w-[85%]" />
+          </div>
+        </div>
+      </section>
+
+      <!--EXPERIENCE-->
+      <section id="experience" class="container-page py-16 md:py-24">
+        <h2 class="section-title">Experience</h2>
+        <div class="grid gap-8 mt-10 md:grid-cols-[1fr_2fr] md:gap-12">
           <div>
-            <p class="mb-2 p-2 md:p-6"> <i class="fa-solid fa-envelope"></i>
-            <span>mashrifa1610@gmail.com</span></p>
-           <p class="mb-2 p-2 md:px-6"><i class="fa-brands fa-linkedin"></i>
-            <span>linkedin.com/in/mashrifa</span></P>
+            <h3 class="text-xl font-semibold text-accent">IT Intern</h3>
+            <p>Adnovs Technologies LLP</p>
+            <p class="text-muted">Kannur</p>
+          </div>
+          <div class="grid gap-8 sm:grid-cols-2">
+            <div class="border-t-4 border-accent pt-5">
+              <h4 class="text-lg font-semibold">Software testing</h4>
+              <p class="mt-2">Started the internship in manual testing: executing test cases, identifying defects and validating web applications.</p>
             </div>
-
-         <form class="grid grid-cols-1">
-                <label for="name">Name</label>
-                <input class="border-1 rounded-lg mt-1 p-1" type="text" id="name">   <!--for in label must match with id in input element-->
-                
-                <label for="email">Email</label>
-                <input class="border-1 rounded-lg mt-1 p-1" type="email" id="email">
-
-                <label for="message">Message</label>
-                <textarea class="border-1 resize-none rounded-lg mt-1 p-1" id="message" rows="10" cols="30"></textarea>
-
-                <button class="border-1 mt-4 rounded-lg w-50 justify-self-center bg-amber-950 text-beige hover:bg-amber-700 transition-colors shadow-2xl" type="submit">Send</button>
-              </form>
+            <div class="border-t-4 border-accent-hover pt-5">
+              <h4 class="text-lg font-semibold">Web development</h4>
+              <p class="mt-2">Working with React, Python, Django and Django REST Framework.</p>
             </div>
-       </section>
-  
-    
+          </div>
+        </div>
+      </section>
 
+      <!--PROJECTS-->
+      <section id="projects" class="container-page pb-16 md:pb-24">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid gap-6 md:grid-cols-2 mt-10">
+          <article class="flex flex-col rounded-3xl bg-surface p-6 md:p-8">
+            <h3 class="text-2xl font-semibold text-accent">Dermacure</h3>
+            <p class="font-semibold">AI-powered skin disease detection</p>
+            <p class="mt-4 mb-6">A web platform that classifies skin diseases with a CNN model. I built the model, the responsive frontend, a chatbot and an appointment booking system.</p>
+            <ul class="flex flex-wrap gap-2 mt-auto" aria-label="Technologies">
+              <li class="tag">Python</li>
+              <li class="tag">Flask</li>
+              <li class="tag">CNN</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">SQLAlchemy</li>
+              <li class="tag">MySQL</li>
+            </ul>
+          </article>
+
+          <article class="flex flex-col rounded-3xl bg-surface p-6 md:p-8">
+            <h3 class="text-2xl font-semibold text-accent">SENTRY</h3>
+            <p class="font-semibold">Behavioral biometric authentication</p>
+            <p class="mt-4 mb-6">A final-year team project that authenticates people by their interaction patterns. I contributed to the system design and authentication logic, and managed the documentation with the team.</p>
+            <ul class="flex flex-wrap gap-2 mt-auto" aria-label="Technologies">
+              <li class="tag">Python</li>
+              <li class="tag">Machine learning</li>
+              <li class="tag">System architecture</li>
+            </ul>
+          </article>
+
+          <article class="grid items-center gap-6 rounded-3xl bg-surface p-6 md:col-span-2 md:grid-cols-2 md:gap-10 md:p-8">
+            <div>
+              <h3 class="text-2xl font-semibold text-accent">Whisk &amp; Crumb</h3>
+              <p class="font-semibold">Recipe website</p>
+              <p class="mt-4 mb-6">A responsive recipe website with a home page and a cookie recipe page, published on Vercel.</p>
+              <ul class="flex flex-wrap gap-2" aria-label="Technologies">
+                <li class="tag">HTML</li>
+                <li class="tag">Tailwind CSS</li>
+                <li class="tag">Vite</li>
+              </ul>
+              <div class="flex flex-wrap gap-3 mt-6">
+                <a href="https://recipe-jqk3.vercel.app" target="_blank" rel="noopener noreferrer" class="button button-solid">View recipe site</a>
+                <a href="https://github.com/Mashrifa13/recipe" target="_blank" rel="noopener noreferrer" class="button button-outline">See the code</a>
+              </div>
+            </div>
+            <img src="/recipe.webp" alt="Home page of the Whisk &amp; Crumb recipe website" width="1280" height="800" loading="lazy" class="w-full rounded-xl border border-accent/20" />
+          </article>
+        </div>
+      </section>
+
+      <!--SKILLS-->
+      <section id="skills" class="bg-band">
+        <div class="container-page py-16 md:py-24">
+          <h2 class="section-title">Skills</h2>
+          <div class="grid gap-6 mt-10 md:grid-cols-2">
+            <div class="rounded-3xl bg-surface p-6">
+              <h3 class="text-lg font-semibold text-accent">Testing</h3>
+              <ul class="flex flex-wrap gap-2 mt-4">
+                <li class="tag">Manual testing</li>
+                <li class="tag">Test case execution</li>
+                <li class="tag">Defect identification</li>
+                <li class="tag">Validation</li>
+                <li class="tag">Web application testing</li>
+              </ul>
+            </div>
+            <div class="rounded-3xl bg-surface p-6">
+              <h3 class="text-lg font-semibold text-accent">Development</h3>
+              <ul class="flex flex-wrap gap-2 mt-4">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">Tailwind CSS</li>
+                <li class="tag">React</li>
+                <li class="tag">Python</li>
+                <li class="tag">Django</li>
+                <li class="tag">Django REST Framework</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--EDUCATION-->
+      <section id="education" class="container-page py-16 md:py-24">
+        <h2 class="section-title">Education</h2>
+        <ul class="mt-10 divide-y divide-line/50 border-y border-line/50">
+          <li class="grid gap-1 py-6 md:grid-cols-[1fr_2fr] md:gap-12">
+            <p class="text-muted">2022–2026</p>
+            <div>
+              <h3 class="text-lg font-semibold">B.Tech, Computer Science and Engineering</h3>
+              <p>Sree Narayana Guru College of Engineering and Technology, Payyannur</p>
+            </div>
+          </li>
+          <li class="grid gap-1 py-6 md:grid-cols-[1fr_2fr] md:gap-12">
+            <p class="text-muted">2020–2022</p>
+            <div>
+              <h3 class="text-lg font-semibold">Higher Secondary Education, Science</h3>
+              <p>Government Higher Secondary School, Cherukunnu</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!--CONTACT-->
+      <section id="contact" class="bg-band">
+        <div class="container-page grid gap-10 py-16 md:grid-cols-2 md:py-24">
+          <div>
+            <h2 class="section-title">Get in touch</h2>
+            <p class="mt-4 text-lg">For roles, projects or questions, send a message or email me directly.</p>
+            <ul class="mt-8 space-y-3">
+              <li><a href="mailto:mashrifa1610@gmail.com" class="underline underline-offset-4 hover:text-accent">mashrifa1610@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/mashrifa" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">LinkedIn</a></li>
+              <li><a href="https://github.com/Mashrifa13" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">GitHub</a></li>
+            </ul>
+          </div>
+
+          <!--hidden until an access key is set in src/main.ts-->
+          <form id="contact-form" class="space-y-4 rounded-3xl bg-surface p-6 md:p-8" hidden>
+            <div>
+              <label for="name">Name</label>
+              <input class="field" type="text" id="name" name="name" autocomplete="name" required /> <!--for in label must match with id in input element-->
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input class="field" type="email" id="email" name="email" autocomplete="email" required />
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea class="field resize-y" id="message" name="message" rows="5" required></textarea>
+            </div>
+            <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" aria-hidden="true" /> <!--spam trap: people never see it, bots tick it-->
+            <button class="button button-solid" type="submit">Send</button>
+            <p id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!--FOOTER-->
+    <footer class="border-t border-line/50 bg-band">
+      <div class="container-page flex flex-wrap justify-between gap-2 py-6 text-sm">
+        <p>© 2027 Mashrifa</p>
+        <p>Kannur, Kerala</p>
+      </div>
+    </footer>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
