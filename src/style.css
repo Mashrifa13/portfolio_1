@@ -1,5 +1,66 @@
 @import "tailwindcss";
 
-@theme{
-  --color-beige: #faf2d7; 
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-page: #0d1828; /* main background */
+  --color-band: #13223a; /* header, opening, skills and contact sections */
+  --color-surface: #1b2e4b; /* cards and form */
+  --color-line: #6f86a6; /* borders */
+  --color-ink: #edf3fa; /* main text */
+  --color-muted: #afbfd3; /* secondary text */
+  --color-accent: #9ccbf0;
+  --color-accent-hover: #cfe6f9;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-padding-top: 5rem; /* keeps headings clear of the sticky header */
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-hover);
+    outline-offset: 3px;
+  }
+
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-6xl mx-auto px-5 md:px-8;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-semibold text-balance;
+  }
+
+  .nav-link {
+    @apply inline-block py-1 hover:text-accent-hover transition-colors;
+  }
+
+  .button {
+    @apply inline-block rounded-full border-2 border-accent px-6 py-3 font-semibold transition-colors cursor-pointer;
+  }
+
+  .button-solid {
+    @apply bg-accent text-page hover:bg-accent-hover hover:border-accent-hover disabled:opacity-60;
+  }
+
+  .button-outline {
+    @apply text-accent hover:bg-accent hover:text-page;
+  }
+
+  .tag {
+    @apply rounded-full bg-accent/15 px-3 py-1 text-sm text-accent;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-line bg-page px-3 py-2 mt-1;
+  }
 }
